@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2147227320">
+<path id="Vector" d="M2 16V14H0V2H2V0H4V2H6V14H4V16H2ZM2 12H4V4H2V12ZM10 16V11H8V4H10V0H12V4H14V11H12V16H10ZM10 9H12V6H10V9Z" fill="url(#paint0_linear_11427_11358)"/>
+<path id="Subtract" d="M20 0V7H22V14H20V16H18V14H16V7H18V0H20ZM18 9V12H20V9H18Z" fill="url(#paint1_linear_11427_11358)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_11427_11358" x1="7" y1="0" x2="7" y2="16" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2541BE"/>
+<stop offset="1" stop-color="#001489"/>
+</linearGradient>
+<linearGradient id="paint1_linear_11427_11358" x1="19" y1="0" x2="19" y2="16" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2541BE"/>
+<stop offset="1" stop-color="#001489"/>
+</linearGradient>
+</defs>
+</svg>
